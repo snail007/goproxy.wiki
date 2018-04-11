@@ -1,4 +1,4 @@
-懒的看的小朋友可以使用gui客户端生成配置参数：ttps://github.com/dfdragon/kcptun_gclient/releases
+懒的看的小朋友可以使用gui客户端生成配置参数：https://github.com/dfdragon/kcptun_gclient/releases
 
 注意：客户端和服务端参数必须一致的有:
 
