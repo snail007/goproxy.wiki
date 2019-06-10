@@ -1,0 +1,1 @@
+经过多方测试与筛选，goproxy的socks5代理可以完美对接第三方安卓客户端[BifrostV.apk](https://github.com/snail007/stuff/releases/tag/BifrostV)，支持认证，在goproxy服务端启用认证后，BifrostV填写认证用户名和密码即可。
