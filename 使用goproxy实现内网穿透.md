@@ -17,7 +17,6 @@ C：内网ip 192.168.228.129（无外网ip，能访问外网）
 ### 部署  
 #### 安装goproxy  
 分别在B和C上安装goproxy工具。  
-百度云下载地址：链接: https://pan.baidu.com/s/1c56eYi 密码: zk4u
 
 ```
 自动安装：
@@ -43,7 +42,7 @@ wget https://raw.githubusercontent.com/snail007/goproxy/master/install.sh
 
 ```
 ##创建proxy的公钥和私钥文件
-proxy keygen
+proxy keygen -C proxy
 
 ##建立端口映射
 proxy tbridge -p ":33080" -C proxy.crt -K proxy.key --daemon
